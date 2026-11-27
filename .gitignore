@@ -1,0 +1,60 @@
+# 本仓库只放面向公众的设计文档。
+# 任何个人数据、运行数据、配置、密钥都不得进入版本控制。
+
+# 运行数据
+state/
+logs/
+memory-library/
+backups/
+*.jsonl
+*.jsonl.zstd
+*.sqlite
+*.db
+
+# 配置与密钥
+config.json
+config.*.json
+*.env
+.env*
+*.pem
+*.key
+*token*
+*secret*
+
+# 人格与角色设定（永不公开）
+roles/
+persona*
+*.persona.md
+
+# 会话与对话记录
+sessions/
+*.docx
+*.pdf
+
+# 图片默认不进仓库（截图会泄露详情面板）。
+# 例外：架构图放 docs/img/，只允许 svg 和手工绘制的 png。
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+!docs/img/
+!docs/img/*.svg
+!docs/img/*.png
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+node_modules/
+.venv/
+__pycache__/
+.vscode/
+.idea/
+
+# 本机路径痕迹
+*.bak
+*.bak-*
+*.before-*
+_tmp/
+_dump/
+_render/
