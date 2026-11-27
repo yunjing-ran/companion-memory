@@ -77,4 +77,12 @@
 
 ## 许可
 
-文档采用 CC BY 4.0，见 [LICENSE](LICENSE)。
+文档采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，法律文本见 [LICENSE](LICENSE)。
+
+转载或演绎时请署名，建议格式：
+
+```text
+来源：companion-memory（https://github.com/yunjing-ran/companion-memory），CC BY 4.0
+```
+
+本仓库不包含代码、角色设定、记忆数据或对话记录。若未来加入可运行代码，代码部分将另行以 MIT 许可发布。
