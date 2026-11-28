@@ -31,6 +31,11 @@
 
 ## 四层结构
 
+![四层结构](docs/img/architecture.svg)
+
+<details>
+<summary>文字版</summary>
+
 ```
 接入层    IM / CLI / 任意通道
    ↓
@@ -41,11 +46,15 @@
 在场层    内在状态 → 待说清单 → 主动消息（带刹车）
 ```
 
-四层的细节分别在：
+</details>
+
+文档索引：
 
 - [docs/01-memory.md](docs/01-memory.md) —— 记忆的类型、字段、生命周期、冲突处理
 - [docs/02-cost.md](docs/02-cost.md) —— 成本结构、实测 token、为什么平
 - [docs/03-presence.md](docs/03-presence.md) —— 主动性分层与刹车参数
+- [docs/04-failures.md](docs/04-failures.md) —— 五个判断错误，以及它们是怎么被发现的
+- [docs/05-walkthrough.md](docs/05-walkthrough.md) —— 一条消息从进来到变成一条记忆的完整路径
 
 ## 已验证
 
