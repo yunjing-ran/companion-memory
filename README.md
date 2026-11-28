@@ -4,6 +4,8 @@
 
 这不是一个框架，也不是一个可直接安装的产品。它是一份**设计与运行记录**，来自一套真实运行了 40 天的单用户系统。代码未开源，原因是它绑定了单一用户的人格、数据与本机环境；可复用的部分是这套结构，不是那些文件。
 
+> 国内镜像：[gitee.com/yunjing-ran/companion-memory](https://gitee.com/yunjing-ran/companion-memory)
+
 ---
 
 ## 问题
